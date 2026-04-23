@@ -60,27 +60,4 @@ mistral = MistralModel()
 response = mistral.generate_response(query)
 ```
 
-## Qdrant
 
-Qdrant is a vector search engine designed for similarity search, nearest neighbor search, and clustering of high-dimensional data.
-
-### Docker Installation
-
-To use Qdrant, pull the Docker image and run it as a container:
-
-```bash
-docker pull qdrant/qdrant
-docker run -p 6333:6333 qdrant/qdrant
-```
-
-For detailed instructions, visit the [Qdrant website](https://qdrant.tech/).
-
-## Usage
-
-1. **Memory Buffer**: Utilize the memory buffer for fast data retrieval.
-2. **Huge Data Storage**: Store and retrieve large datasets efficiently using the vector database.
-3. **Models**: Use Faster Whisper for speech recognition and Mistral for natural language processing.
-
-## Contributing
-
-Contributions are welcome! Feel free to submit pull requests or open issues for any improvements or suggestions.
